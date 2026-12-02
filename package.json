@@ -1,0 +1,10 @@
+{
+  "name": "graphql-postgres-demo",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build:frontend": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "test": "npm --prefix backend test"
+  }
+}

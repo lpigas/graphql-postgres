@@ -1,0 +1,21 @@
+{
+  "name": "graphql-lab-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "npm run typecheck && npm run bundle",
+    "bundle": "esbuild app.tsx users.tsx create.tsx --bundle --jsx=automatic --outdir=dist",
+    "watch": "npm run bundle -- --watch=forever"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3",
+    "@types/react-dom": "19.2.4"
+  }
+}
